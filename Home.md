@@ -10,4 +10,4 @@
 
 * [[Dynamic DNS]]
 * [[Naming Hosts]]
-* [[FAQ]]
+* [[Frequently Asked Questions]]
