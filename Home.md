@@ -1,7 +1,8 @@
-### Usage
+### Main
 
 * [Manpage](https://github.com/dswd/vpncloud.rs/blob/master/vpncloud.md)
 * [[Performance Measurements]]
+* [Changelog](https://github.com/dswd/vpncloud.rs/blob/master/CHANGELOG.md)
 
 ### Tutorials
 
