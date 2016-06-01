@@ -1,6 +1,7 @@
 ### Usage
 
 * [Manpage](https://github.com/dswd/vpncloud.rs/blob/master/vpncloud.md)
+* [[Performance Measurements]]
 
 ### Tutorials
 
