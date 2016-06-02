@@ -12,7 +12,7 @@ Receiver node:
   * Realtek RTL8111/8168/8411 Gigabit Network
   * Ubuntu 14.04 (Kernel 3.13.0-63-generic)
 
-VpnCloud version: `VpnCloud v0.5.0, protocol version 1, libsodium 1.0.10 (AES256: true)`
+VpnCloud version: `VpnCloud v0.6.0, protocol version 1, libsodium 1.0.10 (AES256: true)`
 
 The sender runs the following command:
 
