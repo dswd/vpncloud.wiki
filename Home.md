@@ -13,3 +13,4 @@
 * [[Dynamic DNS]]
 * [[Naming Hosts]]
 * [[Frequently Asked Questions]]
+* [[Security Advisories]]
