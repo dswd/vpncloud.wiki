@@ -1,5 +1,5 @@
 ## Scenario
-![Point to point scenario](../imgs/point_to_point_scenario.png)
+![Point to point scenario](imgs/point_to_point_scenario.png)
 
 Three single nodes should be connected via a secure VPN. `node1` and `node3` have fixed addresses but `node2` has a dynamic address that changes regularly.
 
