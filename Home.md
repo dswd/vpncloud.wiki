@@ -1,7 +1,7 @@
 ### Main
 
 * [Manpage](https://github.com/dswd/vpncloud.rs/blob/master/vpncloud.md)
-* [[Performance Measurements]]
+* [Performance Measurements](https://vpncloud.ddswd.de/features/performance/)
 * [Changelog](https://github.com/dswd/vpncloud.rs/blob/master/CHANGELOG.md)
 
 ### Tutorials
