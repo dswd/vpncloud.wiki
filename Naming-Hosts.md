@@ -1,1 +1,1 @@
-Please see https://vpncloud.ddswd.de/usage/naming-hosts/
+Please see https://vpncloud.ddswd.de/docs/naming-hosts/
