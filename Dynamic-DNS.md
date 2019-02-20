@@ -1,1 +1,1 @@
-Please see https://vpncloud.ddswd.de/usage/dynamic-dns/
+Please see https://vpncloud.ddswd.de/docs/dynamic-dns/
