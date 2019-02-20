@@ -8,12 +8,12 @@
 
 ### Tutorials
 
-* [Point-to-Point Tutorial](https://vpncloud.ddswd.de/usage/tutorial-point-to-point)
-* [Dial-in Tutorial](https://vpncloud.ddswd.de/usage/tutorial-dial-in)
+* [Point-to-Point Tutorial](https://vpncloud.ddswd.de/docs/tutorial-point-to-point)
+* [Dial-in Tutorial](https://vpncloud.ddswd.de/docs/tutorial-dial-in)
 
 ### Other Topics
 
-* [Dynamic DNS](https://vpncloud.ddswd.de/usage/dynamic-dns)
-* [Naming Hosts](https://vpncloud.ddswd.de/usage/naming-hosts)
+* [Dynamic DNS](https://vpncloud.ddswd.de/docs/dynamic-dns)
+* [Naming Hosts](https://vpncloud.ddswd.de/docs/naming-hosts)
 * [Frequently Asked Questions](https://vpncloud.ddswd.de/faq)
-* [Security Advisories](https://vpncloud.ddswd.de/security-advisory)
+* [Security Advisories](https://vpncloud.ddswd.de/accouncements)
