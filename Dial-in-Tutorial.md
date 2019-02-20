@@ -1,1 +1,1 @@
-Please see https://vpncloud.ddswd.de/usage/tutorial-dial-in/
+Please see https://vpncloud.ddswd.de/docs/tutorial-dial-in/
