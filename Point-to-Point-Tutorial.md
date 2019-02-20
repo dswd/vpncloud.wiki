@@ -1,1 +1,1 @@
-Please see https://vpncloud.ddswd.de/usage/tutorial-point-to-point/
+Please see https://vpncloud.ddswd.de/docs/tutorial-point-to-point/
