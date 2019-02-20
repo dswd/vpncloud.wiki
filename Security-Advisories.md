@@ -1,1 +1,0 @@
-Please see https://vpncloud.ddswd.de/security-advisory/
