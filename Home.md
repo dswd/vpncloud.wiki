@@ -2,7 +2,7 @@
 
 **Please see the homepage at https://vpncloud.ddswd.de**
 
-* [Manpage](https://github.com/dswd/vpncloud.rs/blob/master/vpncloud.md)
+* [Manpage](https://github.com/dswd/vpncloud.rs/blob/master/vpncloud.adoc)
 * [Performance Measurements](https://vpncloud.ddswd.de/features/performance)
 * [Changelog](https://github.com/dswd/vpncloud.rs/blob/master/CHANGELOG.md)
 
