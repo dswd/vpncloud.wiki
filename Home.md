@@ -13,7 +13,7 @@
 
 ### Other Topics
 
-* [Dynamic DNS](https://vpncloud.ddswd.de/docs/dynamic-dns)
-* [Naming Hosts](https://vpncloud.ddswd.de/docs/naming-hosts)
+* [Dynamic DNS](https://vpncloud.ddswd.de/docs/tutorials/basic/#dynamic-dns)
+* [Naming Hosts](https://vpncloud.ddswd.de/docs/tutorials/basic/#naming-hosts)
 * [Frequently Asked Questions](https://vpncloud.ddswd.de/faq)
 * [Security Advisories](https://vpncloud.ddswd.de/accouncements)
